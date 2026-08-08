@@ -20,6 +20,9 @@ import Shop from './pages/Shop.jsx'
 import SeriesPage from './pages/SeriesPage.jsx'
 import SeriesDetail from './pages/SeriesDetail.jsx'
 import CollectionDetail from './pages/CollectionDetail.jsx'
+import AboutUs from './pages/AboutUs.jsx'
+import PrivacyPolicy from './pages/PrivacyPolicy.jsx'
+import TermsOfUse from './pages/TermsOfUse.jsx'
 import BackToTop from './components/BackToTop.jsx'
 
 function App() {
@@ -80,6 +83,9 @@ function App() {
         <Route path="/korean-series" element={<SeriesPage category="Korean Series" setPage={setPage} navigateToSeries={navigateToSeries} />} />
         <Route path="/japanese-series" element={<SeriesPage category="Japanese Series" setPage={setPage} navigateToSeries={navigateToSeries} />} />
         <Route path="/series-detail/:seriesId" element={<SeriesDetail setPage={setPage} />} />
+        <Route path="/about" element={<AboutUs />} />
+<Route path="/privacy" element={<PrivacyPolicy />} />
+<Route path="/terms" element={<TermsOfUse />} />
       </Routes>
       <Footer setPage={setPage} />
       <BackToTop />

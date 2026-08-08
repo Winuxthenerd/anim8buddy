@@ -1,0 +1,63 @@
+.static-page {
+  min-height: 100vh;
+  background: #f9f9f9;
+  padding-bottom: 80px;
+}
+
+.static-header {
+  background: #1a1a2e;
+  padding: 64px 48px 48px;
+  border-bottom: 4px solid #ff6b35;
+}
+
+.static-title {
+  font-size: 40px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.static-updated {
+  font-size: 14px;
+  color: rgba(255,255,255,0.5);
+}
+
+.static-content {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.static-content p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.8;
+}
+
+.static-content h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-top: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #ff6b35;
+}
+
+.static-highlight {
+  font-weight: 700;
+  color: #1a1a2e !important;
+  font-size: 17px !important;
+}
+
+@media (max-width: 768px) {
+  .static-header {
+    padding: 48px 24px 36px;
+  }
+
+  .static-title {
+    font-size: 28px;
+  }
+}

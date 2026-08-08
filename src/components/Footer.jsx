@@ -33,10 +33,10 @@ function Footer({ setPage }) {
           </div>
           <div className="footer-col">
             <h4>Company</h4>
-            <a href="#">About Us</a>
-            <a href="#">Contact</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Use</a>
+            <a href="#" onClick={() =>         setPage('about')}>About Us</a>
+<a href="#">Contact</a>
+<a href="#" onClick={() => setPage('privacy')}>Privacy Policy</a>
+<a href="#" onClick={() => setPage('terms')}>Terms of Use</a>
           </div>
         </div>
 

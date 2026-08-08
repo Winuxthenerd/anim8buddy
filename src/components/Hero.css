@@ -75,17 +75,17 @@
   }
 
   .hero-overlay h1 {
-    font-size: 35px;
+    font-size: 40px;
     max-width: 100%;
   }
 
   .hero-overlay p {
-    font-size: 15px;
+    font-size: 18px;
     max-width: 100%;
   }
 
   .hero-btn {
     padding: 12px 24px;
-    font-size: 15px;
+    font-size: 16px;
   }
 }
