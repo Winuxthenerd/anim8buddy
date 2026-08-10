@@ -1,6 +1,7 @@
 import  { useState, useRef, useEffect } from 'react'
 import { allMovies, allSeries } from '../data'
 import './Header.css'
+import logo from '../assets/logo.png'
 
 const allContent = [
   ...allMovies.map(m => ({ ...m, type: 'movie' })),
@@ -48,8 +49,7 @@ function Header({ setPage, navigateToSeries, navigateToMovie }) {
   return (
     <header className="header">
       <div className="header-logo" onClick={() => navigate('home')} style={{ cursor: 'pointer' }}>
-        <span className="logo-icon">▶</span>
-        <span className="logo-text">Anim8buddy</span>
+        <img src={logo} alt="Anim8buddy" className="logo-img" />
       </div>
 
       <nav className={`header-nav ${menuOpen ? 'open' : ''}`}>
