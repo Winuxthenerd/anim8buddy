@@ -1,0 +1,63 @@
+.ad-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f0f0;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 32px 0;
+}
+
+.ad-banner {
+  height: 90px;
+  padding: 0 48px;
+}
+
+.ad-video {
+  height: 200px;
+  padding: 0 48px;
+}
+
+.ad-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ad-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+}
+
+.ad-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #aaa;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.ad-video-placeholder {
+  font-size: 24px;
+  color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .ad-banner {
+    height: 70px;
+    padding: 0 16px;
+  }
+
+  .ad-video {
+    height: 160px;
+    padding: 0 16px;
+  }
+} 
