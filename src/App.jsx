@@ -23,6 +23,7 @@ import CollectionDetail from './pages/CollectionDetail.jsx'
 import AboutUs from './pages/AboutUs.jsx'
 import PrivacyPolicy from './pages/PrivacyPolicy.jsx'
 import TermsOfUse from './pages/TermsOfUse.jsx'
+import VideoAds from './components/VideoAds.jsx'
 import BackToTop from './components/BackToTop.jsx'
 
 function App() {
@@ -58,6 +59,7 @@ function App() {
           <>
             <Hero setPage={setPage} />
             <Trivia />
+            <VideoAds />
             <Collections navigateToCollection={navigateToCollection} />
           </>
         } />

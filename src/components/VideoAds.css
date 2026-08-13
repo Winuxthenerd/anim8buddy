@@ -1,0 +1,117 @@
+.video-ads {
+  background: #1a1a2e;
+  padding: 40px 48px;
+}
+
+.video-ads-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.video-ads-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+
+.video-player {
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  display: block;
+}
+
+.video-mute-btn {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(0,0,0,0.6);
+  border: none;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  z-index: 10;
+}
+
+.video-mute-btn:hover {
+  background: rgba(0,0,0,0.85);
+}
+
+.video-dots {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.video-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.video-dot.active {
+  background: #ff6b35;
+}
+
+.video-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 240px;
+  border: 2px dashed rgba(255,255,255,0.15);
+  border-radius: 12px;
+}
+
+.video-placeholder-icon {
+  font-size: 40px;
+  color: rgba(255,255,255,0.2);
+}
+
+.video-placeholder-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.4);
+}
+
+.video-placeholder-sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.2);
+}
+
+@media (max-width: 768px) {
+  .video-ads {
+    padding: 32px 24px;
+  }
+
+  .video-placeholder {
+    height: 180px;
+  }
+}
