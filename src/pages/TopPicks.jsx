@@ -1,5 +1,6 @@
 import MovieCard from '../components/MovieCard'
 import './TopPicks.css'
+import BannerAd from '../components/BannerAd'
 
 const picks = [
   { title: 'The Angry Birds Movie', year: 2016 },
@@ -30,6 +31,7 @@ function TopPicks() {
         <h1 className="toppicks-title">Top Picks</h1>
         <p className="toppicks-subtitle">Our favourite animations handpicked just for you.</p>
       </div>
+      <BannerAd />
       <div className="toppicks-grid">
         {picks.map((movie, index) => (
           <MovieCard

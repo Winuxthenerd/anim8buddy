@@ -22,6 +22,7 @@ import hoodie2Front from '../assets/shop/hoodie2-front.jpeg'
 import hoodie2Back from '../assets/shop/hoodie2-back.jpeg'
 import hoodie3Front from '../assets/shop/hoodie3-front.jpeg'
 import hoodie3Back from '../assets/shop/hoodie3-back.jpeg'
+import BannerAd from '../components/BannerAd'
 
 
 
@@ -184,6 +185,7 @@ function Shop() {
           <p className="shop-subtitle">----Available Until September 30th 2026----</p>
         </div>
       </div>
+      <BannerAd />
 
       <div className="shop-section">
         <div className="shop-section-header">

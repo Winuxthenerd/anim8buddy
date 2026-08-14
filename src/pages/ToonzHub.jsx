@@ -1,6 +1,7 @@
 import  { useRef } from 'react'
 import './ToonzHub.css'
 import MovieCard from '../components/MovieCard'
+import BannerAd from '../components/BannerAd'
 
 const studios = [
   {
@@ -112,6 +113,7 @@ function ToonzHub({ setPage }) {
         <h1 className="toonzhub-title">ToonzHub</h1>
         <p className="toonzhub-subtitle">Browse movies by studio <br></br> Click View All to see the full catalog.</p>
       </div>
+      <BannerAd />
       {studios.map((studio) => (
         <StudioRow key={studio.name} studio={studio} setPage={setPage} />
       ))}
