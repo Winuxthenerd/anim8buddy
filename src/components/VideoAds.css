@@ -120,3 +120,33 @@
   display: block;
   cursor: pointer;
 }
+
+.video-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  border: none;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.2s;
+}
+
+.video-arrow:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+.video-arrow-left {
+  left: 12px;
+}
+
+.video-arrow-right {
+  right: 12px;
+}

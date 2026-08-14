@@ -4,8 +4,8 @@ import ad1 from '../assets/ads/ad1.mp4'
 import ad2 from '../assets/ads/ad2.mp4'
 
 const ads = [
-  { id: 1, src: ad1, company: 'Company One', link: '#' },
-  { id: 2, src: ad2, company: 'Company Two', link: '#' },
+  { id: 1, src: ad1, company: 'Company One', link: 'https://companyone.com' },
+  { id: 2, src: ad2, company: 'Company Two', link: 'https://companytwo.com' },
 ]
 
 function VideoAds() {
@@ -24,6 +24,14 @@ function VideoAds() {
     setCurrent((prev) => (prev + 1) % ads.length)
   }
 
+  const prev = () => {
+    setCurrent((prev) => (prev - 1 + ads.length) % ads.length)
+  }
+
+  const next = () => {
+    setCurrent((prev) => (prev + 1) % ads.length)
+  }
+
   const currentAd = ads[current]
 
   return (
@@ -33,18 +41,30 @@ function VideoAds() {
 
         {currentAd.src ? (
           <div className="video-wrapper">
+            <button className="video-arrow video-arrow-left" onClick={prev}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+
             <a href={currentAd.link} target="_blank" rel="noreferrer" className="video-link">
-                <video
-                    ref={videoRef}
-                    className="video-player"
-                    muted={muted}
-                    autoPlay
-                    playsInline
-                    onEnded={handleEnded}
-                >
-                    <source src={currentAd.src} type="video/mp4" />
-                </video>
-             </a>
+              <video
+                ref={videoRef}
+                className="video-player"
+                muted={muted}
+                autoPlay
+                playsInline
+                onEnded={handleEnded}
+              >
+                <source src={currentAd.src} type="video/mp4" />
+              </video>
+            </a>
+
+            <button className="video-arrow video-arrow-right" onClick={next}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
 
             <button
               className="video-mute-btn"
@@ -80,7 +100,7 @@ function VideoAds() {
           <div className="video-placeholder">
             <span className="video-placeholder-icon">▶</span>
             <p className="video-placeholder-text">{currentAd.company}</p>
-            <p className="video-placeholder-sub">Video ad space upload your MP4 to go live</p>
+            <p className="video-placeholder-sub">Video ad space — upload your MP4 to go live</p>
           </div>
         )}
       </div>
