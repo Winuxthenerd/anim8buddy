@@ -4,8 +4,8 @@ import ad1 from '../assets/ads/ad1.mp4'
 import ad2 from '../assets/ads/ad2.mp4'
 
 const ads = [
-  { id: 1, src: ad1, company: 'Company One' },
-  { id: 2, src: ad2, company: 'Company Two' },
+  { id: 1, src: ad1, company: 'Company One', link: '#' },
+  { id: 2, src: ad2, company: 'Company Two', link: '#' },
 ]
 
 function VideoAds() {
@@ -33,16 +33,18 @@ function VideoAds() {
 
         {currentAd.src ? (
           <div className="video-wrapper">
-            <video
-              ref={videoRef}
-              className="video-player"
-              muted={muted}
-              autoPlay
-              playsInline
-              onEnded={handleEnded}
-            >
-              <source src={currentAd.src} type="video/mp4" />
-            </video>
+            <a href={currentAd.link} target="_blank" rel="noreferrer" className="video-link">
+                <video
+                    ref={videoRef}
+                    className="video-player"
+                    muted={muted}
+                    autoPlay
+                    playsInline
+                    onEnded={handleEnded}
+                >
+                    <source src={currentAd.src} type="video/mp4" />
+                </video>
+             </a>
 
             <button
               className="video-mute-btn"

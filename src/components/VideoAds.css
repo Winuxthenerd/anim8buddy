@@ -115,3 +115,8 @@
     height: 180px;
   }
 }
+
+.video-link {
+  display: block;
+  cursor: pointer;
+}
