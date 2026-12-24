@@ -179,7 +179,7 @@ function Trivia() {
   return (
     <section className="trivia">
       <div className="trivia-inner">
-        <div className="trivia-label">🎯 Daily Anime Quiz</div>
+        <div className="trivia-label"> Daily Anime Quiz</div>
         <h2 className="trivia-question">{question.question}</h2>
 
         <div className="trivia-options">
@@ -217,8 +217,8 @@ function Trivia() {
         ) : (
           <div className={`trivia-result ${isCorrect ? 'result-correct' : 'result-wrong'}`}>
             {isCorrect
-              ? '🎉 Congratulations! That is correct!'
-              : `❌ Not quite! The correct answer was: ${question.options[question.answer]}`}
+              ? ' Congratulations! That is correct!'
+              : ` Not quite! The correct answer was: ${question.options[question.answer]}`}
           </div>
         )}
 

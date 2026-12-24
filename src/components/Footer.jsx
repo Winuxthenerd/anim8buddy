@@ -44,7 +44,7 @@ function Footer({ setPage }) {
 
       <div className="footer-bottom">
         <p>© {currentYear} Anim8buddy. All rights reserved.</p>
-        <p>Made with ❤️ for animation lovers across Nigeria.</p>
+        <p>Made for animation lovers across Nigeria.</p>
       </div>
     </footer>
   )
